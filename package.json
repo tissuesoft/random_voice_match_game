@@ -1,0 +1,12 @@
+{
+  "name": "gamelink",
+  "private": true,
+  "description": "GameLink MVP monorepo",
+  "scripts": {
+    "infra:up": "bash scripts/infra-up.sh",
+    "demo": "bash scripts/demo.sh",
+    "backend:dev": "npm --prefix apps/backend run start:dev",
+    "backend:test": "npm --prefix apps/backend test",
+    "backend:build": "npm --prefix apps/backend run build"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "GameLink",
+  "short_name": "GameLink",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0F1419",
+  "theme_color": "#0D7377",
+  "description": "Game-based voice match — pick a game, START, match in ~10s",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}

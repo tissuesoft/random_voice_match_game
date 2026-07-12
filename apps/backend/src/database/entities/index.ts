@@ -1,0 +1,12 @@
+export { User } from './user.entity';
+export { Game } from './game.entity';
+export { GameProfile } from './game-profile.entity';
+export { MatchingQueue } from './matching-queue.entity';
+export { MatchRoom } from './match-room.entity';
+export { VoiceRoom } from './voice-room.entity';
+export { ChatMessage } from './chat-message.entity';
+export { Friend } from './friend.entity';
+export { Report } from './report.entity';
+export { Block } from './block.entity';
+export { Ban } from './ban.entity';
+export { RecentMatch } from './recent-match.entity';

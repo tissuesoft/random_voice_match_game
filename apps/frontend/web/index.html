@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="GameLink — pick a game, match in seconds, voice + chat">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GameLink">
+  <link rel="manifest" href="manifest.json">
+  <title>GameLink</title>
+  <style>
+    body {
+      margin: 0;
+      background: #0F1419;
+      overflow: hidden;
+    }
+    #loading {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: system-ui, sans-serif;
+      color: #C5F467;
+      background: linear-gradient(160deg, #0F1419 0%, #0D7377 100%);
+    }
+    #loading h1 {
+      font-size: 2.5rem;
+      letter-spacing: 0.08em;
+      margin: 0 0 1rem;
+    }
+    .pulse {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #C5F46733;
+      animation: pulse 1.4s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(0.8); opacity: 0.5; }
+      50% { transform: scale(1.2); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div id="loading">
+    <h1>GameLink</h1>
+    <div class="pulse"></div>
+    <p style="color:#8aa; margin-top:1rem; font-size:0.9rem;">Loading…</p>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var el = document.getElementById('loading');
+      if (el) el.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

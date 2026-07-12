@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.env
+*.log
+.DS_Store
+.idea/
+.vscode/
+apps/backend/.env
+apps/frontend/.dart_tool/
+apps/frontend/.flutter-plugins
+apps/frontend/.flutter-plugins-dependencies
+apps/frontend/.packages
+apps/frontend/build/
+apps/frontend/.pub-cache/
+apps/frontend/ios/Pods/
+*.iml
